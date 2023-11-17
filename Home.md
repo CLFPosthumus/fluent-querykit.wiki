@@ -61,7 +61,6 @@ const query = queryBuilder
 // Result: 'City _= "New" && (Population > 1000000 || Country == "USA" )'
 ```
 
-#### ... (Other complex query examples)
 
 ## Advanced Features
 
@@ -73,8 +72,6 @@ const query = queryBuilder
 const result = queryBuilder.startsWithCaseInsensitive("name", "John").build();
 // Result: 'name _=* "John"'
 ```
-
-#### ... (Other string manipulation examples)
 
 ## Query Execution
 
